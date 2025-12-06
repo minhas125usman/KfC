@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>KFC — Clone</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Oswald:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <div class="nav-left">
+        <button class="burger" id="menuToggle" aria-label="menu">
+          <span class="lines"></span>
+        </button>
+        
+       
+    
+        <img src="./asessts/1.png">
+     <div class="nav-actions desktop-only">
+          <button class="pill"><span class="icon">🚴</span> DELIVERY</button>
+          <button class="pill"><span class="icon">🏠</span> PICKUP</button>
+        </div>
+      </div>
+
+      <div class="nav-right">
+        <div class="pill cart-pill"><span class="icon">🧺</span> <span id="cartCount">0</span></div>
+        <button class="btn-login">LOGIN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-slider" id="heroSlider">
+          <div class="slides" id="slides">
+            <div class="slide"><img src="https://www.kfcpakistan.com/images/356cc7f0-b1d4-11f0-a11e-dfd9b60dad48-App-Banner-&-Web_desktop_image-2025-10-25185543.jpg" alt="hero1"></div>
+            <div class="slide"><img src="https://www.kfcpakistan.com/images/f9ef5210-9789-11f0-8081-2946661625ed-Deal2_desktop_image-2025-09-22075850.jpg" alt="hero2"></div>
+            <div class="slide"><img src="https://www.kfcpakistan.com/images/f7b63910-ab60-11f0-872c-074fb0609310-Web-Banner_desktop_image-2025-10-17135540.jpg" alt="hero3"></div>
+          </div>
+          <button class="arrow left" id="prev" aria-label="previous">‹</button>
+          <button class="arrow right" id="next" aria-label="next">›</button>
+        </div>
+
+        <div class="hero-cta"><button class="reorder">REORDER</button></div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories">
+      <div class="container">
+        <div class="cat-row" id="catRow">
+          <article class="cat" data-title="Promotion">
+            <img alt="promotion" src="https://www.kfcpakistan.com/images/624d93e0-ade6-11f0-96b3-699096726dc2-App-web-kiosgroup-thumbnail-2025-10-20185545.png">
+            <h4>Promotion</h4><div class="underline-red"></div>
+          </article>
+
+          <article class="cat" data-title="Everyday Value">
+            <img alt="value" src="https://www.kfcpakistan.com/images/12dd14f0-c523-11ee-a0b2-43ac3530dd54-KRUNCH-590X480-2024-02-06190812.png">
+            <h4>Everyday Value</h4><div class="underline-red"></div>
+          </article>
+
+          <article class="cat" data-title="Ala-Carte-&-Combos">
+            <img alt="combos" src="https://www.kfcpakistan.com/images/98cb1040-7688-11f0-b1e7-2930b7ece6e7-KentuckyComboGT-2025-08-11075549.png">
+            <h4>Ala-Carte-&-Combos</h4><div class="underline-red"></div>
+          </article>
+
+          <article class="cat" data-title="Signature-Boxes">
+            <img alt="signature" src="https://www.kfcpakistan.com/images/448c6f10-c38b-11f0-b78b-ebc0384838d8-GroupThumbnailSCD1person-2025-11-17075856.png">
+            <h4>Signature-Boxes</h4><div class="underline-red"></div>
+          </article>
+
+          <article class="cat" data-title="Sharing">
+            <img alt="sharing" src="https://www.kfcpakistan.com/images/97a8fe70-7688-11f0-9a86-dbbfcb55fbdd-FF2GT-2025-08-11075548.png">
+            <h4>Sharing</h4><div class="underline-red"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEST SELLERS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>BEST SELLERS</h2>
+          <a class="view-all" href="#">VIEW ALL</a>
+        </div>
+
+        <div class="cards" id="bestCards">
+          <!-- card (repeatable) -->
+          <article class="card" data-desc="Crispy chicken fillet, lettuce and signature sauce in toasted bun">
+            <div class="price-badge">Rs310</div>
+            <h3>Krunch Burger</h3>
+            <div class="food-img"><img alt="krunch" src="https://www.kfcpakistan.com/images/29700d60-f1a2-11ef-9e56-b384176afb2a-Krunchburger_variant_0-2025-02-23045345.png"></div>
+            <div class="card-footer">
+              <button class="btn add" data-name="Krunch Burger" data-price="310">Add</button>
+            </div>
+          </article>
+
+          <article class="card" data-desc="Double-layered spicy chicken with cheese and fresh lettuce">
+            <div class="price-badge">Rs770</div>
+            <h3>Mighty Zinger</h3>
+            <div class="food-img"><img alt="zinger" src="https://www.kfcpakistan.com/images/65428500-ea56-11ef-bf82-75f537a23a2b-Mighty_variant_0-2025-02-13220345.png"></div>
+            <div class="card-footer">
+              <button class="btn add" data-name="Mighty Zinger" data-price="770">Add</button>
+            </div>
+          </article>
+
+          <article class="card" data-desc="Classic chicken pieces served with fries and dip">
+            <div class="price-badge">Rs620</div>
+            <h3>Chicken &amp; Chips</h3>
+            <div class="food-img"><img alt="chicken" src="https://www.kfcpakistan.com/images/43a98620-ffaa-11ed-b6b3-6970cc1cd666-chicken-n-chips_variant_0-2023-05-31115706.png"></div>
+            <div class="card-footer">
+              <button class="btn add" data-name="Chicken & Chips" data-price="620">Add</button>
+            </div>
+          </article>
+
+          <article class="card" data-desc="Bucket of our famous hot wings — great for sharing">
+            <div class="price-badge">Rs670</div>
+            <h3>Hot Wings Bucket</h3>
+            <div class="food-img"><img alt="bucket" src="https://www.kfcpakistan.com/images/fccb1390-51f5-11f0-a06d-7b4baa759cfb-13-min_variant_0-2025-06-25185539.png"></div>
+            <div class="card-footer">
+              <button class="btn add" data-name="Hot Wings Bucket" data-price="670">Add</button>
+            </div>
+          </article>
+
+          <article class="card" data-desc="Crispy fries, seasoned to perfection">
+            <div class="price-badge">Rs150</div>
+            <h3>Fries</h3>
+            <div class="food-img"><img alt="fries" src="https://www.kfcpakistan.com/images/fd32bd40-9789-11f0-83b4-4163beaff48f-KrunchCombo-2025-09-22075856.png"></div>
+            <div class="card-footer">
+              <button class="btn add" data-name="Fries" data-price="150">Add</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- dynamic detail box (hidden) -->
+        <div id="detailBox" class="detail-box" aria-hidden="true">
+          <button id="detailClose" class="detail-close">✕</button>
+          <div class="detail-inner">
+            <img id="detailImg" src="" alt="item image">
+            <div class="detail-content">
+              <h3 id="detailTitle"></h3>
+              <p id="detailPrice" class="price-badge small-detail"></p>
+              <p id="detailDesc" class="small-muted"></p>
+              <div class="detail-actions">
+                <button id="detailAdd" class="btn add">Add to cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROMO / TWO COLUMN -->
+    <section class="section">
+      <div class="container">
+        <div class="promo-wrap">
+          <div class="promo-left"><img alt="promo app" src="https://www.kfcpakistan.com/static/media/pickup.a1ba2c21d4d480d9de3a.jpg"></div>
+          <aside class="promo-right">
+            <h3>Adding 11 herbs and spices</h3>
+            <p class="small-muted">Explore our menu and add items to your cart.</p>
+            <a class="cta" href="#">EXPLORE MENU</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <img src="./asessts/1.png">
+        <!-- <img src="data:image/png;base64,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"> -->
+      </div>
+
+      <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Careers</a>
+      </div>
+
+      <div class="footer-links">
+        <a href="#">Contact Us</a>
+        <a href="#">Store Locator</a>
+        <a href="#">Track Order</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
